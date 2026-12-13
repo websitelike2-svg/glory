@@ -1,1 +1,1 @@
-# glory
+# JXE-GLORY-V2
